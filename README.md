@@ -164,10 +164,10 @@ GitHub: [@afreensheik](https://github.com/afreensheik)
 ## 📸 Application Screenshots
 
 ### 1. Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](./screenshots/dashboard.png)
 
 ### 2. House Price Prediction
-![Prediction Result](screenshots/prediction_result.png)
+![Prediction Result](./screenshots/prediction_result.png)
 
 ### 3. Model Comparison
-![Model Comparison](screenshots/model_comparison.png)
+![Model Comparison](./screenshots/model_comparison.png)
