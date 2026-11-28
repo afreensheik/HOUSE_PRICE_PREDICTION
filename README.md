@@ -160,3 +160,14 @@ GitHub: [@afreensheik](https://github.com/afreensheik)
 ---
 
 ⭐ If you find this project interesting, consider giving the repository a star!
+
+## 📸 Application Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. House Price Prediction
+![Prediction Result](screenshots/prediction_result.png)
+
+### 3. Model Comparison
+![Model Comparison](screenshots/model_comparison.png)
