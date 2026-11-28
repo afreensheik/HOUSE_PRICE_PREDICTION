@@ -1,102 +1,162 @@
-# House Price Prediction Using Regression Algorithms
+# 🏡 House Price Prediction Using Machine Learning
 
-A beginner-friendly Machine Learning project that predicts median house values using regression algorithms and presents the results in a Streamlit web application.
+A machine learning web application that predicts median house values using multiple regression algorithms. Built with **Python, Scikit-learn, Pandas, Matplotlib, and Streamlit**.
 
-## Important dataset note
+## 📌 Project Overview
 
-This project uses the **California Housing dataset** provided by scikit-learn. The target is median house value expressed in units of **$100,000**. This dataset represents California census block groups; it does **not** represent Indian cities or current Indian property prices. Predictions are educational estimates, not financial advice or live valuations.
+This project uses the California Housing dataset to predict median house values based on various housing and demographic features.
 
-## Features
+It provides an interactive dashboard where users can:
+- Enter housing-related information.
+- Predict median house values using different regression algorithms.
+- Compare model performance.
+- Explore evaluation metrics and visualizations.
 
-- Predict a house-value estimate from eight input features.
-- Compare Linear Regression, Ridge Regression, Decision Tree and Random Forest.
-- Evaluate models using R², MAE and RMSE.
-- View a model-comparison chart.
-- Explore dataset information in the About tab.
+## ✨ Features
 
-## Project structure
+- Interactive Streamlit dashboard.
+- House value prediction using four regression algorithms.
+- Model performance comparison.
+- Data visualization and performance insights.
+- Pre-trained machine learning models.
+- Custom dashboard design with a house-themed background.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Streamlit | Web application |
+| Scikit-learn | Machine learning |
+| Pandas | Data processing |
+| Matplotlib | Data visualization |
+| Joblib | Model serialization |
+
+## 🤖 Machine Learning Algorithms
+
+The project implements four regression algorithms:
+
+1. Linear Regression
+2. Ridge Regression
+3. Decision Tree Regression
+4. Random Forest Regression
+
+## 📊 Model Performance
+
+| Algorithm | R² Score | MAE | RMSE |
+|---|---:|---:|---:|
+| Random Forest | 0.8048 | 0.3277 | 0.5057 |
+| Decision Tree | 0.6713 | 0.4267 | 0.6563 |
+| Ridge Regression | 0.5758 | 0.5332 | 0.7456 |
+| Linear Regression | 0.5758 | 0.5332 | 0.7456 |
+
+**Best Performing Model:** Random Forest Regression
+
+The Random Forest model achieved the highest R² score among the four algorithms.
+
+## 📂 Project Structure
 
 ```text
-house_price_prediction/
+House_Price_Prediction/
+│
 ├── app.py
 ├── train_model.py
 ├── requirements.txt
+├── Run_Project.bat
 ├── README.md
 ├── .gitignore
+├── house_bg.jpg
+│
 ├── data/
-│   └── california_housing.csv       # created after training
+│
 └── models/
-    ├── linear_regression.joblib     # created after training
-    ├── ridge_regression.joblib      # created after training
-    ├── decision_tree.joblib         # created after training
-    ├── random_forest.joblib         # created after training
-    ├── model_metrics.csv             # created after training
-    ├── feature_names.json            # created after training
-    └── best_model.json               # created after training
+    ├── random_forest.joblib
+    ├── decision_tree.joblib
+    ├── linear_regression.joblib
+    ├── ridge_regression.joblib
+    ├── best_model.json
+    ├── model_metrics.csv
+    └── features_names.json
 ```
 
-## Requirements
+## ⚙️ Installation and Setup
 
-- Python 3.9 or later
-- Internet connection for the first dataset download
+### 1. Clone the repository
 
-## Run locally (Windows)
+```bash
+git clone https://github.com/afreensheik/HOUSE_PRICE_PREDICTION.git
+```
 
-1. Download or clone this repository.
-2. Open Command Prompt in the project folder.
-3. Create and activate a virtual environment (recommended):
+### 2. Navigate to the project folder
 
-   ```bash
-   py -m venv .venv
-   .venv\Scripts\activate
-   ```
+```bash
+cd HOUSE_PRICE_PREDICTION
+```
 
-4. Install dependencies:
+### 3. Create a virtual environment
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+python -m venv venv
+```
 
-5. Train and save the models:
+### 4. Activate the virtual environment
 
-   ```bash
-   python train_model.py
-   ```
+**Windows:**
 
-6. Start the web app:
+```bash
+venv\Scripts\activate
+```
 
-   ```bash
-   streamlit run app.py
-   ```
+### 5. Install dependencies
 
-7. Open the local URL shown in the terminal (usually http://localhost:8501).
+```bash
+pip install -r requirements.txt
+```
 
-The dataset is downloaded and cached by scikit-learn on first training. Keep the generated `models/` files in the repository so the app can load them without retraining. The app also loads the dataset to show dataset details, so the first app launch may need internet access.
+### 6. Run the application
 
-## Algorithms
+```bash
+streamlit run app.py
+```
 
-- **Linear Regression:** fits a linear relationship between input features and target.
-- **Ridge Regression:** linear regression with L2 regularization.
-- **Decision Tree Regression:** learns decision rules by splitting feature values.
-- **Random Forest Regression:** combines predictions from multiple decision trees.
+The application will open in your browser at:
 
-## Evaluation metrics
+`http://localhost:8501`
 
-- **R²:** goodness-of-fit measure; closer to 1 is generally better.
-- **MAE:** average absolute prediction error; lower is better.
-- **RMSE:** square root of average squared error; lower is better.
+## 📈 Evaluation Metrics
 
-Errors are measured in the dataset target units ($100,000), not dollars.
+The models are evaluated using:
 
-## GitHub submission checklist
+- **R² Score:** Measures how much variation in the target variable is explained by the model.
+- **MAE:** Measures the average absolute prediction error.
+- **RMSE:** Measures prediction error while giving larger errors more weight.
 
-- [ ] Run `python train_model.py` successfully.
-- [ ] Confirm all model files and `data/california_housing.csv` were created.
-- [ ] Run `streamlit run app.py` and test a prediction.
-- [ ] Check the README and dataset limitation note.
-- [ ] Upload the complete project to a public GitHub repository (unless the company specifies private).
-- [ ] Share the repository URL with the company.
+## 📚 Dataset
 
-## Responsible use
+This project uses the **California Housing dataset**, which contains housing and demographic information collected from California census block groups.
 
-This is an academic demonstration. It should not be used to determine actual property prices, make purchases, or provide financial advice.
+The dataset includes features such as:
+- Median Income
+- House Age
+- Average Rooms
+- Average Bedrooms
+- Population
+- Average Occupancy
+- Latitude
+- Longitude
+
+**Note:** The predictions represent median house values from the California Housing benchmark dataset. They are not estimates of current property prices in India.
+
+## 🎯 Project Objective
+
+The objective is to understand and implement regression-based machine learning techniques, compare their performance, and develop an interactive application for house value prediction.
+
+## 👩‍💻 Author
+
+**Afreen Sheik**
+
+GitHub: [@afreensheik](https://github.com/afreensheik)
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
