@@ -158,16 +158,6 @@ The objective is to understand and implement regression-based machine learning t
 GitHub: [@afreensheik](https://github.com/afreensheik)
 
 ---
-## 📸 Application Screenshots
-
-### 1. Dashboard
-![Dashboard](./screenshots/dashboard.png)
-
-### 2. House Price Prediction
-![Prediction Result](./screenshots/prediction_result.png)
-
-### 3. Model Comparison
-![Model Comparison](./screenshots/model_comparison.png)
 
 ⭐ If you find this project interesting, consider giving the repository a star!
 
